@@ -5,8 +5,15 @@
     <link>https://empire.cngov.org/en/</link>
     <description>Every golden age believed it would last forever. Then it didn&apos;t.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:28:07 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:43:10 GMT</lastBuildDate>
     <atom:link href="https://empire.cngov.org/en/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>How the Manchus Turned a Frontier Regime into an Empire</title>
+      <link>https://empire.cngov.org/en/manchu-eight-banners-empire/</link>
+      <guid isPermaLink="true">https://empire.cngov.org/en/manchu-eight-banners-empire/</guid>
+      <description>The Qing was not a simple horse-riding conquest. It combined the Eight Banners, Mongol alliances, Tibetan Buddhism, Han bureaucracy, and a multi-voice throne.</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>The Rise and Fall of Balhae</title>
       <link>https://empire.cngov.org/en/balhae/</link>
@@ -141,10 +148,10 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>The Rise and Fall of Ancient Carthage</title>
+      <title>The Last Night of Carthage: Why Rome Wanted It Gone</title>
       <link>https://empire.cngov.org/en/ancient-carthage/</link>
       <guid isPermaLink="true">https://empire.cngov.org/en/ancient-carthage/</guid>
-      <description>Ancient Carthage was an ancient civilization based in North Africa.</description>
+      <description>Carthage was not Rome&apos;s evil twin. It was a commercial empire of ships, ports, mercenaries and trade — and Rome decided it had to disappear.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -418,13 +425,6 @@
       <link>https://empire.cngov.org/en/kingdom-of-kongo/</link>
       <guid isPermaLink="true">https://empire.cngov.org/en/kingdom-of-kongo/</guid>
       <description>The Kingdom of Kongo was a kingdom in Central Africa.</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>The Rise and Fall of Songhai Empire</title>
-      <link>https://empire.cngov.org/en/songhai-empire/</link>
-      <guid isPermaLink="true">https://empire.cngov.org/en/songhai-empire/</guid>
-      <description>The Songhai Empire was a state located in the western part of the Sahel during the 15th and 16th centuries.</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>

@@ -5,8 +5,15 @@
     <link>https://empire.cngov.org/</link>
     <description>每个盛世都以为自己能永远这样。然后就没有然后了。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:28:09 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:43:12 GMT</lastBuildDate>
     <atom:link href="https://empire.cngov.org/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>满洲如何从边疆政权变成帝国？</title>
+      <link>https://empire.cngov.org/manchu-eight-banners-empire/</link>
+      <guid isPermaLink="true">https://empire.cngov.org/manchu-eight-banners-empire/</guid>
+      <description>清朝不是一次“骑马民族征服”，而是把八旗、蒙古盟友、藏传佛教、汉地官僚和多语皇权拼在一起。它的统治成本，藏在中原、草原、西藏和东北亚的交界处。</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>渤海：一个帝国的成本</title>
       <link>https://empire.cngov.org/balhae/</link>
@@ -141,10 +148,10 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
-      <title>古迦太基：散场前的裂缝</title>
+      <title>迦太基的最后一夜，罗马为什么一定要它消失？</title>
       <link>https://empire.cngov.org/ancient-carthage/</link>
       <guid isPermaLink="true">https://empire.cngov.org/ancient-carthage/</guid>
-      <description>公元前264年，西西里岛的一座小城让罗马和迦太基第一次拔刀。此后一百多年，两个地中海强国反复赌上舰队、雇佣军和商路，直到迦太基城被夷为平地。</description>
+      <description>迦太基不是罗马的“邪恶双胞胎”，而是一个靠海军、商路、雇佣军和殖民地网络运转的商业帝国。它的毁灭，是地中海霸权转移时最彻底的一次清零。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
     <item>
@@ -418,13 +425,6 @@
       <link>https://empire.cngov.org/kingdom-of-kongo/</link>
       <guid isPermaLink="true">https://empire.cngov.org/kingdom-of-kongo/</guid>
       <description>刚果王国是中非的一个王国。它位于今安哥拉北部、刚果民主共和国西部、加蓬南部和刚果共和国。其最大范围西起大西洋，东至宽戈河，北起刚果河，南至宽扎河。</description>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>桑海帝国的秩序是怎么崩的？</title>
-      <link>https://empire.cngov.org/songhai-empire/</link>
-      <guid isPermaLink="true">https://empire.cngov.org/songhai-empire/</guid>
-      <description>桑海帝国是15世纪和16世纪位于萨赫勒西部地区的一个国家。在鼎盛时期，它是历史上最大的非洲帝国之一。该国因其历史学名称而闻名，源自其最大的民族和统治精英——桑海人。</description>
       <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     </item>
   </channel>
